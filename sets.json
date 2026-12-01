@@ -2166,5 +2166,127 @@
     "ex": "Life has always been confined to corridors and islands here."
    }
   ]
+ },
+ {
+  "id": "c14-t1-l1",
+  "book": "Cambridge 14",
+  "test": "1",
+  "passage": "1",
+  "skill": "listening",
+  "status": "pub",
+  "items": [
+   {
+    "id": "c14t1l1-01",
+    "word": "resident",
+    "ipa": "/ˈrezɪdənt/",
+    "vi": "cư dân",
+    "pos": "noun",
+    "ex": "The residents of the street complained about the noise."
+   },
+   {
+    "id": "c14t1l1-02",
+    "word": "come over",
+    "ipa": "/kʌm ˈəʊvə/",
+    "vi": "ghé qua",
+    "pos": "phrasal verb",
+    "ex": "Why don't you come over for dinner on Friday?"
+   },
+   {
+    "id": "c14t1l1-03",
+    "word": "interior",
+    "ipa": "/ɪnˈtɪəriə/",
+    "vi": "nội thất; bên trong",
+    "pos": "noun / adjective",
+    "ex": "The interior of the house was decorated in a modern style."
+   },
+   {
+    "id": "c14t1l1-04",
+    "word": "antique",
+    "ipa": "/ænˈtiːk/",
+    "vi": "đồ cổ; cổ",
+    "pos": "noun / adjective",
+    "ex": "She bought an antique clock at the market."
+   },
+   {
+    "id": "c14t1l1-05",
+    "word": "available",
+    "ipa": "/əˈveɪləbl/",
+    "vi": "có sẵn; rảnh",
+    "pos": "adjective",
+    "ex": "Is the manager available to see me this afternoon?"
+   },
+   {
+    "id": "c14t1l1-06",
+    "word": "theft",
+    "ipa": "/θeft/",
+    "vi": "vụ trộm",
+    "pos": "noun",
+    "ex": "The theft was reported to the police yesterday."
+   },
+   {
+    "id": "c14t1l1-07",
+    "word": "withdraw",
+    "ipa": "/wɪðˈdrɔː/",
+    "vi": "rút (tiền)",
+    "pos": "verb",
+    "ex": "I need to withdraw some cash from the ATM."
+   },
+   {
+    "id": "c14t1l1-08",
+    "word": "rob",
+    "ipa": "/rɒb/",
+    "vi": "cướp",
+    "pos": "verb",
+    "ex": "Two men tried to rob the bank last night."
+   },
+   {
+    "id": "c14t1l1-09",
+    "word": "rental",
+    "ipa": "/ˈrentl/",
+    "vi": "việc thuê; cho thuê",
+    "pos": "noun / adjective",
+    "ex": "The rental of a car costs fifty pounds a day."
+   },
+   {
+    "id": "c14t1l1-10",
+    "word": "occur",
+    "ipa": "/əˈkɜː/",
+    "vi": "xảy ra",
+    "pos": "verb",
+    "ex": "The accident occurred at about nine o'clock."
+   },
+   {
+    "id": "c14t1l1-11",
+    "word": "crowd round",
+    "ipa": "/kraʊd raʊnd/",
+    "vi": "xúm lại",
+    "pos": "phrasal verb",
+    "ex": "People crowded round to see what had happened."
+   },
+   {
+    "id": "c14t1l1-12",
+    "word": "all of a sudden",
+    "ipa": "/ɔːl əv ə ˈsʌdn/",
+    "vi": "đột nhiên",
+    "pos": "adverb phrase",
+    "ex": "All of a sudden, the lights went out."
+   },
+   {
+    "id": "c14t1l1-13",
+    "word": "reference number",
+    "ipa": "/ˈrefrəns ˌnʌmbə/",
+    "vi": "mã số tham chiếu",
+    "pos": "noun phrase",
+    "ex": "Please quote your reference number when you call."
+   },
+   {
+    "id": "c14t1l1-14",
+    "word": "insurance company",
+    "ipa": "/ɪnˈʃɔːrəns ˌkʌmpəni/",
+    "vi": "công ty bảo hiểm",
+    "pos": "noun phrase",
+    "ex": "The insurance company paid for the damage."
+   }
+  ]
  }
 ]
