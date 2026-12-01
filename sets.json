@@ -2288,5 +2288,151 @@
     "ex": "The insurance company paid for the damage."
    }
   ]
+ },
+ {
+  "id": "c14-t2-l1",
+  "book": "Cambridge 14",
+  "test": "2",
+  "passage": "1",
+  "skill": "listening",
+  "status": "pub",
+  "items": [
+   {
+    "id": "c14t2l1-01",
+    "word": "clinic",
+    "ipa": "/ˈklɪnɪk/",
+    "vi": "phòng khám",
+    "pos": "noun",
+    "ex": "She works at a small clinic near the station."
+   },
+   {
+    "id": "c14t2l1-02",
+    "word": "painkiller",
+    "ipa": "/ˈpeɪnˌkɪlə/",
+    "vi": "thuốc giảm đau",
+    "pos": "noun",
+    "ex": "He took a painkiller for his headache."
+   },
+   {
+    "id": "c14t2l1-03",
+    "word": "belong to",
+    "ipa": "/bɪˈlɒŋ tuː/",
+    "vi": "thuộc về",
+    "pos": "phrasal verb",
+    "ex": "This bag belongs to my sister."
+   },
+   {
+    "id": "c14t2l1-04",
+    "word": "regular",
+    "ipa": "/ˈreɡjələ/",
+    "vi": "thường xuyên; đều đặn",
+    "pos": "adjective",
+    "ex": "Regular exercise is good for your heart."
+   },
+   {
+    "id": "c14t2l1-05",
+    "word": "allergy",
+    "ipa": "/ˈælədʒi/",
+    "vi": "dị ứng",
+    "pos": "noun",
+    "ex": "She has an allergy to peanuts."
+   },
+   {
+    "id": "c14t2l1-06",
+    "word": "apart from",
+    "ipa": "/əˈpɑːt frɒm/",
+    "vi": "ngoài ra; ngoại trừ",
+    "pos": "preposition phrase",
+    "ex": "Apart from Tom, everyone came to the meeting."
+   },
+   {
+    "id": "c14t2l1-07",
+    "word": "occupation",
+    "ipa": "/ˌɒkjuˈpeɪʃn/",
+    "vi": "nghề nghiệp",
+    "pos": "noun",
+    "ex": "Please write your name, age and occupation on the form."
+   },
+   {
+    "id": "c14t2l1-08",
+    "word": "either ... or",
+    "ipa": "/ˈaɪðə ... ɔː/",
+    "vi": "hoặc ... hoặc",
+    "pos": "conjunction",
+    "ex": "You can either call me or send an email."
+   },
+   {
+    "id": "c14t2l1-09",
+    "word": "restaurant chain",
+    "ipa": "/ˈrestrɒnt tʃeɪn/",
+    "vi": "chuỗi nhà hàng",
+    "pos": "noun phrase",
+    "ex": "The restaurant chain has opened ten new branches this year."
+   },
+   {
+    "id": "c14t2l1-10",
+    "word": "aware of",
+    "ipa": "/əˈweə əv/",
+    "vi": "nhận thức được, biết về",
+    "pos": "adjective phrase",
+    "ex": "Many students are not aware of the risks."
+   },
+   {
+    "id": "c14t2l1-11",
+    "word": "ignore",
+    "ipa": "/ɪɡˈnɔː/",
+    "vi": "phớt lờ, bỏ qua",
+    "pos": "verb",
+    "ex": "He ignored the warning and kept driving."
+   },
+   {
+    "id": "c14t2l1-12",
+    "word": "medication",
+    "ipa": "/ˌmedɪˈkeɪʃn/",
+    "vi": "thuốc",
+    "pos": "noun",
+    "ex": "She takes medication for high blood pressure."
+   },
+   {
+    "id": "c14t2l1-13",
+    "word": "deal with",
+    "ipa": "/diːl wɪð/",
+    "vi": "giải quyết, xử lý",
+    "pos": "phrasal verb",
+    "ex": "The manager dealt with the complaint quickly."
+   },
+   {
+    "id": "c14t2l1-14",
+    "word": "on a daily basis / on a regular basis",
+    "ipa": "/ɒn ə ˈdeɪli ˈbeɪsɪs/ /ɒn ə ˈreɡjələ ˈbeɪsɪs/",
+    "vi": "hằng ngày / thường xuyên",
+    "pos": "adverb phrase",
+    "ex": "Nurses deal with emergencies on a daily basis."
+   },
+   {
+    "id": "c14t2l1-15",
+    "word": "competitive",
+    "ipa": "/kəmˈpetətɪv/",
+    "vi": "cạnh tranh; có tính cạnh tranh",
+    "pos": "adjective",
+    "ex": "It is a very competitive job market."
+   },
+   {
+    "id": "c14t2l1-16",
+    "word": "slip",
+    "ipa": "/slɪp/",
+    "vi": "trượt chân; sự trượt",
+    "pos": "verb / noun",
+    "ex": "She slipped on the wet floor and hurt her ankle."
+   },
+   {
+    "id": "c14t2l1-17",
+    "word": "generally",
+    "ipa": "/ˈdʒenrəli/",
+    "vi": "nói chung, thường thì",
+    "pos": "adverb",
+    "ex": "The staff are generally very friendly."
+   }
+  ]
  }
 ]
