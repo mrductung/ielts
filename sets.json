@@ -2434,5 +2434,363 @@
     "ex": "The staff are generally very friendly."
    }
   ]
+ },
+ {
+  "id": "c14-t3-l1",
+  "book": "Cambridge 14",
+  "test": "3",
+  "passage": "1",
+  "skill": "listening",
+  "status": "pub",
+  "items": [
+   {
+    "id": "c14t3l1-01",
+    "word": "facilities",
+    "ipa": "/fəˈsɪlətiz/",
+    "vi": "cơ sở vật chất, tiện nghi",
+    "pos": "noun (plural)",
+    "ex": "The hotel has excellent sports facilities."
+   },
+   {
+    "id": "c14t3l1-02",
+    "word": "come through",
+    "ipa": "/kʌm ˈθruː/",
+    "vi": "được gửi đến, được chuyển đến",
+    "pos": "phrasal verb",
+    "ex": "The confirmation email should come through in a few minutes."
+   },
+   {
+    "id": "c14t3l1-03",
+    "word": "projector",
+    "ipa": "/prəˈdʒektə(r)/",
+    "vi": "máy chiếu",
+    "pos": "noun",
+    "ex": "We need a projector for the presentation."
+   },
+   {
+    "id": "c14t3l1-04",
+    "word": "exhibition",
+    "ipa": "/ˌeksɪˈbɪʃn/",
+    "vi": "cuộc triển lãm",
+    "pos": "noun",
+    "ex": "The museum is holding a photography exhibition."
+   },
+   {
+    "id": "c14t3l1-05",
+    "word": "atrium",
+    "ipa": "/ˈeɪtriəm/",
+    "vi": "sảnh trung tâm có mái kính",
+    "pos": "noun",
+    "ex": "The cafe is located in the main atrium of the building."
+   },
+   {
+    "id": "c14t3l1-06",
+    "word": "standard",
+    "ipa": "/ˈstændəd/",
+    "vi": "tiêu chuẩn; thông thường",
+    "pos": "noun / adjective",
+    "ex": "The standard room includes breakfast."
+   },
+   {
+    "id": "c14t3l1-07",
+    "word": "participant",
+    "ipa": "/pɑːˈtɪsɪpənt/",
+    "vi": "người tham gia",
+    "pos": "noun",
+    "ex": "Each participant received a certificate."
+   },
+   {
+    "id": "c14t3l1-08",
+    "word": "attendee",
+    "ipa": "/ˌætenˈdiː/",
+    "vi": "người tham dự",
+    "pos": "noun",
+    "ex": "All attendees must register at the front desk."
+   },
+   {
+    "id": "c14t3l1-09",
+    "word": "complimentary",
+    "ipa": "/ˌkɒmplɪˈmentri/",
+    "vi": "miễn phí, được tặng kèm",
+    "pos": "adjective",
+    "ex": "Guests receive a complimentary drink on arrival."
+   },
+   {
+    "id": "c14t3l1-10",
+    "word": "railway station",
+    "ipa": "/ˈreɪlweɪ ˌsteɪʃn/",
+    "vi": "ga tàu hỏa",
+    "pos": "noun phrase",
+    "ex": "The hotel is five minutes from the railway station."
+   }
+  ]
+ },
+ {
+  "id": "c14-t1-l2",
+  "book": "Cambridge 14",
+  "test": "1",
+  "passage": "2",
+  "skill": "listening",
+  "status": "pub",
+  "items": [
+   {
+    "id": "c14t1l2-01",
+    "word": "apprenticeship",
+    "ipa": "/əˈprentɪʃɪp/",
+    "vi": "thời gian học việc, học nghề",
+    "pos": "noun",
+    "ex": "She started an apprenticeship at a local engineering firm."
+   },
+   {
+    "id": "c14t1l2-02",
+    "word": "challenging",
+    "ipa": "/ˈtʃælɪndʒɪŋ/",
+    "vi": "đầy thử thách",
+    "pos": "adjective",
+    "ex": "The job is challenging but very rewarding."
+   },
+   {
+    "id": "c14t1l2-03",
+    "word": "supervisor",
+    "ipa": "/ˈsuːpəvaɪzə(r)/",
+    "vi": "người giám sát, quản lý trực tiếp",
+    "pos": "noun",
+    "ex": "Please ask your supervisor if you have any questions."
+   },
+   {
+    "id": "c14t1l2-04",
+    "word": "approachable",
+    "ipa": "/əˈprəʊtʃəbl/",
+    "vi": "dễ gần, dễ tiếp cận",
+    "pos": "adjective",
+    "ex": "Our manager is friendly and approachable."
+   },
+   {
+    "id": "c14t1l2-05",
+    "word": "assign",
+    "ipa": "/əˈsaɪn/",
+    "vi": "giao (việc), phân công",
+    "pos": "verb",
+    "ex": "The teacher assigned a different task to each group."
+   },
+   {
+    "id": "c14t1l2-06",
+    "word": "mentor",
+    "ipa": "/ˈmentɔː(r)/",
+    "vi": "người hướng dẫn, cố vấn",
+    "pos": "noun",
+    "ex": "Every new employee is given a mentor for the first year."
+   },
+   {
+    "id": "c14t1l2-07",
+    "word": "ambition",
+    "ipa": "/æmˈbɪʃn/",
+    "vi": "hoài bão, tham vọng",
+    "pos": "noun",
+    "ex": "His ambition is to run his own business one day."
+   },
+   {
+    "id": "c14t1l2-08",
+    "word": "scheme",
+    "ipa": "/skiːm/",
+    "vi": "chương trình, kế hoạch",
+    "pos": "noun",
+    "ex": "The company runs a training scheme for school leavers."
+   },
+   {
+    "id": "c14t1l2-09",
+    "word": "probationary",
+    "ipa": "/prəˈbeɪʃənri/",
+    "vi": "thử việc",
+    "pos": "adjective",
+    "ex": "The probationary period lasts three months."
+   },
+   {
+    "id": "c14t1l2-10",
+    "word": "eligible",
+    "ipa": "/ˈelɪdʒəbl/",
+    "vi": "đủ điều kiện, có đủ tư cách",
+    "pos": "adjective",
+    "ex": "You are eligible for a discount if you are a student."
+   },
+   {
+    "id": "c14t1l2-11",
+    "word": "circumstance",
+    "ipa": "/ˈsɜːkəmstəns/",
+    "vi": "hoàn cảnh, tình huống",
+    "pos": "noun",
+    "ex": "In no circumstances should you open this door."
+   },
+   {
+    "id": "c14t1l2-12",
+    "word": "assume",
+    "ipa": "/əˈsjuːm/",
+    "vi": "cho rằng, giả định",
+    "pos": "verb",
+    "ex": "I assumed that the shop would be open on Sunday."
+   },
+   {
+    "id": "c14t1l2-13",
+    "word": "permit",
+    "ipa": "/pəˈmɪt/",
+    "vi": "cho phép",
+    "pos": "verb",
+    "ex": "Smoking is not permitted in the building."
+   },
+   {
+    "id": "c14t1l2-14",
+    "word": "statutory",
+    "ipa": "/ˈstætʃətri/",
+    "vi": "theo luật định",
+    "pos": "adjective",
+    "ex": "Employees are entitled to statutory sick pay."
+   },
+   {
+    "id": "c14t1l2-15",
+    "word": "dress code",
+    "ipa": "/ˈdres kəʊd/",
+    "vi": "quy định về trang phục",
+    "pos": "noun phrase",
+    "ex": "The restaurant has a strict dress code."
+   },
+   {
+    "id": "c14t1l2-16",
+    "word": "casual clothes",
+    "ipa": "/ˈkæʒuəl kləʊðz/",
+    "vi": "quần áo thường ngày",
+    "pos": "noun phrase",
+    "ex": "On Fridays we are allowed to wear casual clothes to work."
+   },
+   {
+    "id": "c14t1l2-17",
+    "word": "preferable",
+    "ipa": "/ˈprefrəbl/",
+    "vi": "đáng ưa hơn, tốt hơn",
+    "pos": "adjective",
+    "ex": "Travelling by train is preferable to driving in this weather."
+   },
+   {
+    "id": "c14t1l2-18",
+    "word": "subsidy",
+    "ipa": "/ˈsʌbsədi/",
+    "vi": "trợ cấp, khoản hỗ trợ",
+    "pos": "noun",
+    "ex": "The government provides a subsidy for public transport."
+   },
+   {
+    "id": "c14t1l2-19",
+    "word": "unhygienic",
+    "ipa": "/ˌʌnhaɪˈdʒiːnɪk/",
+    "vi": "mất vệ sinh",
+    "pos": "adjective",
+    "ex": "The kitchen was closed because conditions were unhygienic."
+   }
+  ]
+ },
+ {
+  "id": "c14-t2-l2",
+  "book": "Cambridge 14",
+  "test": "2",
+  "passage": "2",
+  "skill": "listening",
+  "status": "pub",
+  "items": [
+   {
+    "id": "c14t2l2-01",
+    "word": "castle",
+    "ipa": "/ˈkɑːsl/",
+    "vi": "lâu đài",
+    "pos": "noun",
+    "ex": "We visited a medieval castle on the hill."
+   },
+   {
+    "id": "c14t2l2-02",
+    "word": "conquer",
+    "ipa": "/ˈkɒŋkə(r)/",
+    "vi": "chinh phục, xâm chiếm",
+    "pos": "verb",
+    "ex": "The Normans conquered England in 1066."
+   },
+   {
+    "id": "c14t2l2-03",
+    "word": "announce",
+    "ipa": "/əˈnaʊns/",
+    "vi": "thông báo, công bố",
+    "pos": "verb",
+    "ex": "The company announced plans to open a new store."
+   },
+   {
+    "id": "c14t2l2-04",
+    "word": "luxurious",
+    "ipa": "/lʌɡˈʒʊəriəs/",
+    "vi": "sang trọng, xa hoa",
+    "pos": "adjective",
+    "ex": "They stayed in a luxurious hotel by the sea."
+   },
+   {
+    "id": "c14t2l2-05",
+    "word": "enlarge",
+    "ipa": "/ɪnˈlɑːdʒ/",
+    "vi": "mở rộng, phóng to",
+    "pos": "verb",
+    "ex": "The owners decided to enlarge the car park."
+   },
+   {
+    "id": "c14t2l2-06",
+    "word": "amusement park",
+    "ipa": "/əˈmjuːzmənt pɑːk/",
+    "vi": "công viên giải trí",
+    "pos": "noun phrase",
+    "ex": "The children spent the whole day at the amusement park."
+   },
+   {
+    "id": "c14t2l2-07",
+    "word": "retain",
+    "ipa": "/rɪˈteɪn/",
+    "vi": "giữ lại, duy trì",
+    "pos": "verb",
+    "ex": "The old building has retained many of its original features."
+   },
+   {
+    "id": "c14t2l2-08",
+    "word": "wander around",
+    "ipa": "/ˈwɒndə(r) əˈraʊnd/",
+    "vi": "đi dạo quanh, đi lang thang",
+    "pos": "phrasal verb",
+    "ex": "Visitors can wander around the gardens at their own pace."
+   },
+   {
+    "id": "c14t2l2-09",
+    "word": "conservatory",
+    "ipa": "/kənˈsɜːvətri/",
+    "vi": "nhà kính, phòng kính",
+    "pos": "noun",
+    "ex": "They have tea in the conservatory on sunny afternoons."
+   },
+   {
+    "id": "c14t2l2-10",
+    "word": "archer",
+    "ipa": "/ˈɑːtʃə(r)/",
+    "vi": "cung thủ, người bắn cung",
+    "pos": "noun",
+    "ex": "The archer hit the target from fifty metres away."
+   },
+   {
+    "id": "c14t2l2-11",
+    "word": "bow and arrow",
+    "ipa": "/ˌbəʊ ənd ˈærəʊ/",
+    "vi": "cung và tên",
+    "pos": "noun phrase",
+    "ex": "Children can learn to use a bow and arrow at the castle."
+   },
+   {
+    "id": "c14t2l2-12",
+    "word": "souvenir",
+    "ipa": "/ˌsuːvəˈnɪə(r)/",
+    "vi": "quà lưu niệm",
+    "pos": "noun",
+    "ex": "I bought a small souvenir from the gift shop."
+   }
+  ]
  }
 ]
