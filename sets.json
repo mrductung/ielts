@@ -2794,6 +2794,231 @@
   ]
  },
  {
+  "id": "c16-t1-p1",
+  "book": "Cambridge 16",
+  "test": "1",
+  "passage": "1",
+  "status": "pub",
+  "items": [
+   {
+    "id": "c16t1p1-01",
+    "word": "threaten",
+    "ipa": "/ˈθretn/",
+    "vi": "đe dọa",
+    "pos": "verb",
+    "ex": "Pollution continues to threaten marine life."
+   },
+   {
+    "id": "c16t1p1-02",
+    "word": "underneath",
+    "ipa": "/ˌʌndəˈniːθ/",
+    "vi": "ở bên dưới",
+    "pos": "preposition, adverb",
+    "ex": "The cat was hiding underneath the bed."
+   },
+   {
+    "id": "c16t1p1-03",
+    "word": "diabetes",
+    "ipa": "/ˌdaɪəˈbiːtiːz/",
+    "vi": "bệnh tiểu đường",
+    "pos": "noun",
+    "ex": "A healthy diet can lower the risk of diabetes."
+   },
+   {
+    "id": "c16t1p1-04",
+    "word": "shed light on",
+    "ipa": "/ʃed ˈlaɪt ɒn/",
+    "vi": "làm sáng tỏ",
+    "pos": "idiom",
+    "ex": "The new study may shed light on the cause of the disease."
+   },
+   {
+    "id": "c16t1p1-05",
+    "word": "genetic structure",
+    "ipa": "/dʒəˌnetɪk ˈstrʌktʃə(r)/",
+    "vi": "cấu trúc di truyền",
+    "pos": "noun phrase",
+    "ex": "Scientists compared the genetic structure of the two species."
+   },
+   {
+    "id": "c16t1p1-06",
+    "word": "closest relative",
+    "ipa": "/ˌkləʊsɪst ˈrelətɪv/",
+    "vi": "họ hàng gần nhất",
+    "pos": "noun phrase",
+    "ex": "The chimpanzee is one of our closest relatives."
+   },
+   {
+    "id": "c16t1p1-07",
+    "word": "survive",
+    "ipa": "/səˈvaɪv/",
+    "vi": "sống sót, tồn tại",
+    "pos": "verb",
+    "ex": "Few plants can survive in the desert."
+   },
+   {
+    "id": "c16t1p1-08",
+    "word": "tough",
+    "ipa": "/tʌf/",
+    "vi": "khắc nghiệt, khó khăn; dai, bền",
+    "pos": "adjective",
+    "ex": "The animals face tough conditions in winter."
+   },
+   {
+    "id": "c16t1p1-09",
+    "word": "density",
+    "ipa": "/ˈdensəti/",
+    "vi": "mật độ; tỷ trọng",
+    "pos": "noun",
+    "ex": "The city has a high population density."
+   },
+   {
+    "id": "c16t1p1-10",
+    "word": "insufficient",
+    "ipa": "/ˌɪnsəˈfɪʃnt/",
+    "vi": "không đủ, thiếu",
+    "pos": "adjective",
+    "ex": "The food supply was insufficient for the whole group."
+   },
+   {
+    "id": "c16t1p1-11",
+    "word": "undergo",
+    "ipa": "/ˌʌndəˈɡəʊ/",
+    "vi": "trải qua",
+    "pos": "verb",
+    "ex": "The body will undergo many changes during this period."
+   },
+   {
+    "id": "c16t1p1-12",
+    "word": "pregnancy",
+    "ipa": "/ˈpreɡnənsi/",
+    "vi": "thai kỳ, sự mang thai",
+    "pos": "noun",
+    "ex": "Smoking during pregnancy can harm the baby."
+   },
+   {
+    "id": "c16t1p1-13",
+    "word": "dig",
+    "ipa": "/dɪɡ/",
+    "vi": "đào, bới",
+    "pos": "verb",
+    "ex": "Rabbits dig holes in the ground."
+   },
+   {
+    "id": "c16t1p1-14",
+    "word": "den",
+    "ipa": "/den/",
+    "vi": "hang, ổ (của thú)",
+    "pos": "noun",
+    "ex": "The fox returned to its den before dark."
+   },
+   {
+    "id": "c16t1p1-15",
+    "word": "cub",
+    "ipa": "/kʌb/",
+    "vi": "thú con (gấu, sư tử, hổ...)",
+    "pos": "noun",
+    "ex": "The mother bear protects her cubs."
+   },
+   {
+    "id": "c16t1p1-16",
+    "word": "fasting",
+    "ipa": "/ˈfɑːstɪŋ/",
+    "vi": "sự nhịn ăn",
+    "pos": "noun",
+    "ex": "The animal survives long periods of fasting."
+   },
+   {
+    "id": "c16t1p1-17",
+    "word": "deplete",
+    "ipa": "/dɪˈpliːt/",
+    "vi": "làm cạn kiệt",
+    "pos": "verb",
+    "ex": "Overfishing can deplete fish stocks."
+   },
+   {
+    "id": "c16t1p1-18",
+    "word": "paradox",
+    "ipa": "/ˈpærədɒks/",
+    "vi": "nghịch lý",
+    "pos": "noun",
+    "ex": "It is a paradox that such a rich country has so much poverty."
+   },
+   {
+    "id": "c16t1p1-19",
+    "word": "emerge from",
+    "ipa": "/iˈmɜːdʒ frəm/",
+    "vi": "chui ra, xuất hiện từ",
+    "pos": "phrasal verb",
+    "ex": "The bears emerge from their dens in spring."
+   },
+   {
+    "id": "c16t1p1-20",
+    "word": "hibernate",
+    "ipa": "/ˈhaɪbəneɪt/",
+    "vi": "ngủ đông",
+    "pos": "verb",
+    "ex": "Some animals hibernate during the cold months."
+   },
+   {
+    "id": "c16t1p1-21",
+    "word": "mechanism",
+    "ipa": "/ˈmekənɪzəm/",
+    "vi": "cơ chế",
+    "pos": "noun",
+    "ex": "Sweating is a natural mechanism for cooling the body."
+   },
+   {
+    "id": "c16t1p1-22",
+    "word": "bedridden",
+    "ipa": "/ˈbedrɪdn/",
+    "vi": "nằm liệt giường",
+    "pos": "adjective",
+    "ex": "He was bedridden for weeks after the accident."
+   },
+   {
+    "id": "c16t1p1-23",
+    "word": "perceive",
+    "ipa": "/pəˈsiːv/",
+    "vi": "nhận thức, nhìn nhận",
+    "pos": "verb",
+    "ex": "People often perceive the same event differently."
+   },
+   {
+    "id": "c16t1p1-24",
+    "word": "manipulate",
+    "ipa": "/məˈnɪpjuleɪt/",
+    "vi": "điều khiển, thao tác; thao túng",
+    "pos": "verb",
+    "ex": "Scientists can manipulate genes in the laboratory."
+   },
+   {
+    "id": "c16t1p1-25",
+    "word": "hang out of reach",
+    "ipa": "/ˌhæŋ ˌaʊt əv ˈriːtʃ/",
+    "vi": "treo ngoài tầm với",
+    "pos": "verb phrase",
+    "ex": "We hung the food out of reach of the dog."
+   },
+   {
+    "id": "c16t1p1-26",
+    "word": "platform",
+    "ipa": "/ˈplætfɔːm/",
+    "vi": "bệ, nền; thềm; nền tảng",
+    "pos": "noun",
+    "ex": "The bears rest on a platform of floating ice."
+   },
+   {
+    "id": "c16t1p1-27",
+    "word": "majestic",
+    "ipa": "/məˈdʒestɪk/",
+    "vi": "hùng vĩ, oai nghiêm",
+    "pos": "adjective",
+    "ex": "We admired the majestic mountains."
+   }
+  ]
+ },
+ {
   "id": "c16-t1-p2",
   "book": "Cambridge 16",
   "test": "1",
@@ -2951,6 +3176,135 @@
     "vi": "cột mốc quan trọng",
     "pos": "noun",
     "ex": "Graduating from university is a milestone in her life."
+   }
+  ]
+ },
+ {
+  "id": "c16-t1-p3",
+  "book": "Cambridge 16",
+  "test": "1",
+  "passage": "3",
+  "status": "pub",
+  "items": [
+   {
+    "id": "c16t1p3-01",
+    "word": "judgement",
+    "ipa": "/ˈdʒʌdʒmənt/",
+    "vi": "sự phán đoán; sự đánh giá",
+    "pos": "noun",
+    "ex": "A good leader must show sound judgement."
+   },
+   {
+    "id": "c16t1p3-02",
+    "word": "enhancement",
+    "ipa": "/ɪnˈhɑːnsmənt/",
+    "vi": "sự nâng cao, cải thiện",
+    "pos": "noun",
+    "ex": "The software update brought an enhancement in performance."
+   },
+   {
+    "id": "c16t1p3-03",
+    "word": "cognitive",
+    "ipa": "/ˈkɒɡnətɪv/",
+    "vi": "thuộc về nhận thức",
+    "pos": "adjective",
+    "ex": "Reading helps children develop cognitive skills."
+   },
+   {
+    "id": "c16t1p3-04",
+    "word": "discourage",
+    "ipa": "/dɪsˈkʌrɪdʒ/",
+    "vi": "làm nản lòng; ngăn cản",
+    "pos": "verb",
+    "ex": "Do not let one failure discourage you."
+   },
+   {
+    "id": "c16t1p3-05",
+    "word": "algorithm",
+    "ipa": "/ˈælɡərɪðəm/",
+    "vi": "thuật toán",
+    "pos": "noun",
+    "ex": "The app uses an algorithm to suggest videos."
+   },
+   {
+    "id": "c16t1p3-06",
+    "word": "scenario",
+    "ipa": "/səˈnɑːriəʊ/",
+    "vi": "kịch bản, tình huống giả định",
+    "pos": "noun",
+    "ex": "In the worst scenario, the company will close."
+   },
+   {
+    "id": "c16t1p3-07",
+    "word": "transparent",
+    "ipa": "/trænsˈpærənt/",
+    "vi": "minh bạch; trong suốt",
+    "pos": "adjective",
+    "ex": "The process should be fair and transparent."
+   },
+   {
+    "id": "c16t1p3-08",
+    "word": "dilemma",
+    "ipa": "/dɪˈlemə/",
+    "vi": "tình thế tiến thoái lưỡng nan",
+    "pos": "noun",
+    "ex": "She faced a dilemma between work and family."
+   },
+   {
+    "id": "c16t1p3-09",
+    "word": "pensioned off",
+    "ipa": "/ˌpenʃnd ˈɒf/",
+    "vi": "bị cho nghỉ hưu; bị loại bỏ vì cũ",
+    "pos": "phrasal verb",
+    "ex": "Many older workers were pensioned off."
+   },
+   {
+    "id": "c16t1p3-10",
+    "word": "envisage",
+    "ipa": "/ɪnˈvɪzɪdʒ/",
+    "vi": "hình dung, dự tính",
+    "pos": "verb",
+    "ex": "It is hard to envisage life without the internet."
+   },
+   {
+    "id": "c16t1p3-11",
+    "word": "misguide",
+    "ipa": "/ˌmɪsˈɡaɪd/",
+    "vi": "chỉ dẫn sai, làm lạc lối",
+    "pos": "verb",
+    "ex": "False advertising can misguide consumers."
+   },
+   {
+    "id": "c16t1p3-12",
+    "word": "redundancy",
+    "ipa": "/rɪˈdʌndənsi/",
+    "vi": "sự sa thải do dư thừa lao động; sự dư thừa",
+    "pos": "noun",
+    "ex": "Automation may lead to redundancy for some staff."
+   },
+   {
+    "id": "c16t1p3-13",
+    "word": "seize the opportunity",
+    "ipa": "/ˌsiːz ði ˌɒpəˈtjuːnəti/",
+    "vi": "nắm bắt cơ hội",
+    "pos": "idiom",
+    "ex": "You should seize the opportunity to study abroad."
+   },
+   {
+    "id": "c16t1p3-14",
+    "word": "revolution",
+    "ipa": "/ˌrevəˈluːʃn/",
+    "vi": "cuộc cách mạng",
+    "pos": "noun",
+    "ex": "The internet caused a revolution in communication."
+   },
+   {
+    "id": "c16t1p3-15",
+    "word": "subsistence",
+    "ipa": "/səbˈsɪstəns/",
+    "vi": "sự sinh tồn; mức đủ sống",
+    "pos": "noun",
+    "ex": "Many families depend on farming for subsistence."
    }
   ]
  }
