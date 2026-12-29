@@ -2792,5 +2792,166 @@
     "ex": "I bought a small souvenir from the gift shop."
    }
   ]
+ },
+ {
+  "id": "c16-t1-p2",
+  "book": "Cambridge 16",
+  "test": "1",
+  "passage": "2",
+  "status": "pub",
+  "items": [
+   {
+    "id": "c16t1p2-01",
+    "word": "pyramid",
+    "ipa": "/ˈpɪrəmɪd/",
+    "vi": "kim tự tháp",
+    "pos": "noun",
+    "ex": "The Egyptians built the pyramid as a royal tomb."
+   },
+   {
+    "id": "c16t1p2-02",
+    "word": "monument",
+    "ipa": "/ˈmɒnjumənt/",
+    "vi": "đài tưởng niệm; công trình kỷ niệm, di tích",
+    "pos": "noun",
+    "ex": "The monument attracts thousands of visitors every year."
+   },
+   {
+    "id": "c16t1p2-03",
+    "word": "enormous",
+    "ipa": "/ɪˈnɔːməs/",
+    "vi": "to lớn, khổng lồ",
+    "pos": "adjective",
+    "ex": "An enormous amount of stone was needed for the building."
+   },
+   {
+    "id": "c16t1p2-04",
+    "word": "tribute",
+    "ipa": "/ˈtrɪbjuːt/",
+    "vi": "sự tôn vinh, lòng tưởng nhớ",
+    "pos": "noun",
+    "ex": "The statue was built as a tribute to the king."
+   },
+   {
+    "id": "c16t1p2-05",
+    "word": "architect",
+    "ipa": "/ˈɑːkɪtekt/",
+    "vi": "kiến trúc sư",
+    "pos": "noun",
+    "ex": "The architect designed a new museum for the city."
+   },
+   {
+    "id": "c16t1p2-06",
+    "word": "prior to",
+    "ipa": "/ˈpraɪə tə/",
+    "vi": "trước, trước khi",
+    "pos": "preposition phrase",
+    "ex": "Prior to the 1900s, few people travelled abroad."
+   },
+   {
+    "id": "c16t1p2-07",
+    "word": "reign",
+    "ipa": "/reɪn/",
+    "vi": "triều đại, thời gian trị vì; trị vì",
+    "pos": "noun, verb",
+    "ex": "Many temples were built during his reign."
+   },
+   {
+    "id": "c16t1p2-08",
+    "word": "deceased person",
+    "ipa": "/dɪˌsiːst ˈpɜːsn/",
+    "vi": "người đã khuất",
+    "pos": "noun phrase",
+    "ex": "The belongings of the deceased person were placed in the tomb."
+   },
+   {
+    "id": "c16t1p2-09",
+    "word": "bury",
+    "ipa": "/ˈberi/",
+    "vi": "chôn cất, chôn vùi",
+    "pos": "verb",
+    "ex": "They decided to bury the treasure under a tree."
+   },
+   {
+    "id": "c16t1p2-10",
+    "word": "conceive",
+    "ipa": "/kənˈsiːv/",
+    "vi": "hình thành (ý tưởng), nghĩ ra",
+    "pos": "verb",
+    "ex": "He was the first to conceive the idea of a floating city."
+   },
+   {
+    "id": "c16t1p2-11",
+    "word": "ringed",
+    "ipa": "/rɪŋd/",
+    "vi": "được bao quanh (thành vòng)",
+    "pos": "adjective",
+    "ex": "The lake is ringed by high mountains."
+   },
+   {
+    "id": "c16t1p2-12",
+    "word": "carve on",
+    "ipa": "/ˈkɑːv ɒn/",
+    "vi": "khắc lên, chạm lên",
+    "pos": "phrasal verb",
+    "ex": "Visitors are not allowed to carve on the walls."
+   },
+   {
+    "id": "c16t1p2-13",
+    "word": "dig",
+    "ipa": "/dɪɡ/",
+    "vi": "đào, bới",
+    "pos": "verb",
+    "ex": "Workers had to dig a deep hole in the ground."
+   },
+   {
+    "id": "c16t1p2-14",
+    "word": "archaeologist",
+    "ipa": "/ˌɑːkiˈɒlədʒɪst/",
+    "vi": "nhà khảo cổ học",
+    "pos": "noun",
+    "ex": "The archaeologist discovered an ancient tomb."
+   },
+   {
+    "id": "c16t1p2-15",
+    "word": "excavate",
+    "ipa": "/ˈekskəveɪt/",
+    "vi": "khai quật",
+    "pos": "verb",
+    "ex": "The team began to excavate the site last summer."
+   },
+   {
+    "id": "c16t1p2-16",
+    "word": "intricate",
+    "ipa": "/ˈɪntrɪkət/",
+    "vi": "phức tạp, tinh xảo",
+    "pos": "adjective",
+    "ex": "The box is decorated with intricate patterns."
+   },
+   {
+    "id": "c16t1p2-17",
+    "word": "exaggeration",
+    "ipa": "/ɪɡˌzædʒəˈreɪʃn/",
+    "vi": "sự phóng đại, nói quá",
+    "pos": "noun",
+    "ex": "It is no exaggeration to say that the trip changed my life."
+   },
+   {
+    "id": "c16t1p2-18",
+    "word": "constitute",
+    "ipa": "/ˈkɒnstɪtjuːt/",
+    "vi": "cấu thành, tạo thành; được xem là",
+    "pos": "verb",
+    "ex": "Women constitute nearly half of the workforce."
+   },
+   {
+    "id": "c16t1p2-19",
+    "word": "milestone",
+    "ipa": "/ˈmaɪlstəʊn/",
+    "vi": "cột mốc quan trọng",
+    "pos": "noun",
+    "ex": "Graduating from university is a milestone in her life."
+   }
+  ]
  }
 ]
